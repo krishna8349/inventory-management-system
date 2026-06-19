@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+nav {
+  padding: 15px;
+  background: #222;
+}
+
+nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.container {
+  padding: 20px;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+td,
+th {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
