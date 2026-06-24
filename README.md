@@ -249,3 +249,20 @@ Krishnapal Singh Sisodiya
 Backend Engineer | Python Developer
 
 Experience: 3+ Years
+
+
+GitHub Repository
+
+https://github.com/krishna8349/inventory-management-system
+
+Docker Hub Image
+
+https://hub.docker.com/r/krishnapal/inventory-backend
+
+Backend URL
+
+https://inventory-management-system-9jxm.onrender.com/
+
+Frontend URL
+
+https://inventory-management-system-liard-sigma.vercel.app/
